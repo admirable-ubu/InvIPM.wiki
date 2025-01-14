@@ -64,8 +64,10 @@ understands how to use the application.
 As soon as you enter the application, you will be presented with a
 welcome image that explains in general terms the purpose of the
 application, as well as showing the author and tutors of the project.
-The content of this screen is shown in figure **app_bienvenida** shows the
-InvIPM welcome window appearance.
+The content of this screen is shown in figure shows the InvIPM welcome window appearance.
+
+![imagen](https://github.com/user-attachments/assets/b0804d1e-39a3-41f9-aca9-7820e9058d20)
+
 
 At the top right part of this screen, there is a language selector
 between Spanish and English, with their corresponding flags. This makes
@@ -248,5 +250,6 @@ topic of interest.
 Besides, the documentation language corresponds to the one selected in
 the welcome part.
 
-Figure fig:app_ayuda shows how the InvIMP
-Help section looks like.
+Figure  shows how the InvIMP Help section looks like.
+![imagen](https://github.com/user-attachments/assets/3758c1ad-35d9-4a2a-96c0-9c285b55e55c)
+
