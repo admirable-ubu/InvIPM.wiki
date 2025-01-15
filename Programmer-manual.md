@@ -105,7 +105,7 @@ enter your GitHub user.
 
 There are two main options:
 
-### Obtención manual del código fuente
+### Manual source code access
 
 In case we do not consider version control necessary, we can directly
 [download the project’s .zip file from the GitHub repository](https://github.com/admirable-ubu/InvIPM).
@@ -234,7 +234,6 @@ following data, as shown in figure
     program.
 
 -   Files visible to the user.
-
 
 
 Figure  shows the interface that MATLAB offers for creating a Standalone App.
