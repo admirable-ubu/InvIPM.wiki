@@ -12,45 +12,35 @@ The project repository has the following structure:
 -   **/:** Repository root directory. This is where all the project
     directories are located, as well as a README.
 
--   **/app:** Application directory. This contains both the application
+-   **/appcode:** Application directory. This contains both the application
     itself and the directories necessary for its correct execution.
 
--   **/app/src:** Application source code directory.
+-   **/appcode/:** Application source code directory.
 
--   **/app/src/functions:** Directory of the scripts used by the system.
+-   **/appcode/code/functions:** Directory of the scripts used by the system.
 
--   **/app/src/livescripts:** Directory of the livescripts and their
+-   **/appcode/code/livescripts:** Directory of the livescripts and their
     corresponding HTML documentation within the application, both in
     Spanish and English.
 
--   **/app/src/livescripts/img:** Directory of the images used in the
+-   **/appcode/code/livescripts/img:** Directory of the images used in the
     documentation of the livescripts.
 
--   **/app/src/test:** Directory of the unit tests of the ‘/functions’
+-   **/appcode/code/test:** Directory of the unit tests of the ‘/functions’
     scripts. They have a README to run them correctly.
 
--   **/app/data:** Directory of the images provided and their respective
+-   **/appcode/code/data:** Directory of the images provided and their respective
     ground truth images, it also contains a README to explain the
     nomenclature used in the images.
 
--   **/app/data/Imagenes:** Directory of the images provided by the
+-   **/appcode/code/data/images:** Directory of the images provided by the
     application.
 
--   **/app/data/Imagenes_ground_truth:** Directory of the ground truth
+-   **/appcode/code/data/images_ground_truth:** Directory of the ground truth
     images corresponding to the images provided by the application.
 
--   **/app/cache:** Directory of the application cache. The images
-    generated during execution will be saved there.
+-   **/experiment/:** This directory contains the (i) input image/dataset, (ii) output image results when applying the combination of invariant and clustering algorithms, and (iii) a spreadsheet with summary statistics to compare the performance of image segmentation when applying combinations of invariant and clustering algorithms.
 
--   **/app/results:** Directory where the images will be stored by
-    default if the user decides to save the results of the execution.
-
--   **/docs:** Directory of the project documentation.
-
--   **/docs/img:** Directory of the images used in the documentation.
-
--   **/docs/tex:** Directory of the sources in LaTeXformat for the
-    report and annexes.
 
 # Programmer manual
 
